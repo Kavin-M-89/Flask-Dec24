@@ -1,5 +1,5 @@
 # getting os and python official image from dockerhub
-FROM python:3.12.0-slim-bullseye
+FROM python:3.11.9-slim-bullseye
 
 WORKDIR /docker
 
